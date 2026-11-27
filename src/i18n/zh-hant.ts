@@ -12,7 +12,7 @@ const zhHant: Dict = {
     gridView: '瀑布流模式',
     appleTv: 'Apple TV',
     offline: '離線快取',
-    android: 'Android 測試版',
+    android: 'Android 版',
     pricing: '價格',
     guides: '使用指南',
     faq: '常見問題',
@@ -27,8 +27,8 @@ const zhHant: Dict = {
     appStore: '在 App Store 下載',
     appStoreShort: 'App Store',
     appStoreNote: 'iPhone、iPad 和 Apple TV 皆可免費下載',
-    android: '加入 Android 測試版',
-    androidNote: '測試期間 Pro 免費',
+    android: '前往 Google Play 下載',
+    androidNote: 'Android 手機免費下載',
   },
   hero: {
     title: '全螢幕，或瀑布流。你的動態，換個方式看。',
@@ -37,7 +37,7 @@ const zhHant: Dict = {
     toggleToFull: '切換到全螢幕',
     toggleToGrid: '切換到瀑布流',
     demoCaption: '點按鈕切換瀏覽模式，和在 App 裡的操作一樣。',
-    platforms: '支援 iPhone、iPad 和 Apple TV，Android 版測試中。',
+    platforms: '支援 iPhone、iPad、Apple TV 和 Android。',
   },
   wall: {
     title: '功能一覽',
@@ -139,7 +139,7 @@ const zhHant: Dict = {
       },
       {
         q: '可以在哪些裝置上使用？',
-        a: 'iPhone、iPad 和 Apple TV，可從 App Store 下載。Android 版正在 Google Play 上測試，任何人都能加入。',
+        a: 'iPhone、iPad 和 Apple TV 可從 App Store 下載，Android 手機可從 Google Play 下載。',
       },
       {
         q: 'Apple TV 需要再買一次 Pro 嗎？',
@@ -226,23 +226,6 @@ const zhHant: Dict = {
         },
       ],
       requirement: '免費版最多儲存 {limit} 則推文，Pro 不限數量。',
-    },
-    androidBeta: {
-      title: 'Android 版 TweeTok – 加入測試',
-      description:
-        'Android 版 TweeTok 正在 Google Play 上測試，只要三個步驟就能加入。測試期間，所有 Pro 功能都可以免費使用。',
-      h1: 'TweeTok Android 測試版',
-      lead: 'Android 版在正式上架前，正在 Google Play 上進行測試。現在加入，測試期間所有 Pro 功能都免費。',
-      stepsTitle: '三個步驟加入',
-      steps: [
-        { title: '加入 Google 群組', body: '用你的 Google 帳號登入，加入測試人員群組。', action: '開啟群組' },
-        { title: '成為測試人員', body: '用同一個 Google 帳號開啟測試頁面，點選「成為測試人員」。', action: '開啟測試頁面' },
-        { title: '從 Google Play 安裝', body: '從 Google Play 安裝 TweeTok，用 X 帳號登入後即可開始瀏覽。', action: '開啟 Google Play' },
-      ],
-      freeTitle: '測試期間免費',
-      freeItems: ['不限量離線快取', '進階篩選', 'WebDAV 雲端同步', '多帳號'],
-      requirements: '需要 Android 12 以上版本、Google Play 和 X 帳號，且須年滿 18 歲。',
-      sameAccount: '三個步驟請使用同一個 Google 帳號，否則 Google Play 不會顯示這個 App。',
     },
   },
   notFound: {

@@ -53,9 +53,19 @@ export function appStoreLink(campaign: string): string {
   url.searchParams.set('mt', '8');
   return url.href;
 }
-export const ANDROID_GROUP_URL = 'https://groups.google.com/g/tweetok-testers';
-export const ANDROID_OPTIN_URL = 'https://play.google.com/apps/testing/com.tada.tweetok';
-export const ANDROID_STORE_URL = 'https://play.google.com/store/apps/details?id=com.tada.tweetok';
+export const ANDROID_PACKAGE = 'com.tada.tweetok';
+export const ANDROID_STORE_URL = `https://play.google.com/store/apps/details?id=${ANDROID_PACKAGE}`;
+
+/**
+ * Google Play link with an install referrer, so Play Console can attribute installs to the website page
+ * (same campaign token as the App Store link).
+ */
+export function playStoreLink(campaign?: string): string {
+  if (!campaign) return ANDROID_STORE_URL;
+  const url = new URL(ANDROID_STORE_URL);
+  url.searchParams.set('referrer', `utm_source=tweetok.github.io&utm_medium=website&utm_campaign=${campaign}`);
+  return url.href;
+}
 export const PRIVACY_URL = '/privacy/';
 export const SUPPORT_URL = '/support/';
 export const CHILD_SAFETY_URL = '/child-safety/';

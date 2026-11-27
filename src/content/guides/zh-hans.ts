@@ -10,7 +10,7 @@ const zhHans: GuidesDict = {
   updated: '2026 年 11 月更新',
   relatedTitle: '更多指南',
   ctaTitle: '用你自己的时间线试试',
-  ctaBody: 'TweeTok 免费下载，支持 iPhone、iPad 和 Apple TV，Android 版内测也欢迎所有人加入。',
+  ctaBody: 'TweeTok 免费下载：iPhone、iPad 和 Apple TV 在 App Store，Android 在 Google Play。',
   guides: [
     {
       slug: 'apple-tv',

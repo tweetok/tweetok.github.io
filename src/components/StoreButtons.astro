@@ -1,11 +1,11 @@
 ---
-import { appStoreLink, dict, localeInfo, pathFor, type Locale } from '../i18n/locales';
+import { appStoreLink, dict, localeInfo, playStoreLink, type Locale } from '../i18n/locales';
 
 interface Props {
   locale: Locale;
   /** show the small notes under each button */
   notes?: boolean;
-  /** hide the Android button (used on the Android page itself) */
+  /** hide the Google Play button */
   android?: boolean;
   /** where on the page the buttons sit, for analytics: hero, final, feature, guide */
   position?: string;
@@ -42,7 +42,14 @@ const campaign = `web-${pageKey.replace(/^guides(-|$)/, 'g$1')}-${LOCALE_CODE[lo
   {
     android && (
       <div class="store-item">
-        <a class="btn btn-secondary" href={pathFor(locale, 'android-beta')}>
+        <a
+          class="btn btn-secondary"
+          href={playStoreLink(campaign)}
+          rel="noopener"
+          data-track="play_store_click"
+          data-position={position}
+          data-campaign={campaign}
+        >
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
             <path d="M17.6 9.48 19.44 6.3a.38.38 0 1 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.08c-1.77 0-3.43.4-4.92 1.06L5.22 5.92a.38.38 0 1 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z" />
           </svg>

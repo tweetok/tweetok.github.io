@@ -12,7 +12,7 @@ const zhHans: Dict = {
     gridView: '瀑布流',
     appleTv: 'Apple TV',
     offline: '离线缓存',
-    android: 'Android 内测',
+    android: 'Android 版',
     pricing: '价格',
     guides: '使用指南',
     faq: '常见问题',
@@ -27,8 +27,8 @@ const zhHans: Dict = {
     appStore: '在 App Store 下载',
     appStoreShort: 'App Store',
     appStoreNote: '免费，支持 iPhone、iPad 和 Apple TV',
-    android: '加入 Android 内测',
-    androidNote: '内测期间 Pro 功能全部免费',
+    android: '在 Google Play 下载',
+    androidNote: '免费，支持 Android 手机',
   },
   hero: {
     title: '全屏，或者瀑布流。换个方式看你关注的内容。',
@@ -36,7 +36,7 @@ const zhHans: Dict = {
     toggleToFull: '切到全屏',
     toggleToGrid: '切到瀑布流',
     demoCaption: '点按钮切换视图，和 App 里的操作一样。',
-    platforms: '支持 iPhone、iPad 和 Apple TV，Android 版正在内测。',
+    platforms: '支持 iPhone、iPad、Apple TV 和 Android。',
   },
   wall: {
     title: '墙上展出的功能',
@@ -138,7 +138,7 @@ const zhHans: Dict = {
       },
       {
         q: '支持哪些设备？',
-        a: 'iPhone、iPad 和 Apple TV 可在 App Store 下载。Android 版正在 Google Play 上内测，任何人都可以加入。',
+        a: 'iPhone、iPad 和 Apple TV 可在 App Store 下载，Android 手机可在 Google Play 下载。',
       },
       {
         q: 'Apple TV 需要再买一次 Pro 吗？',
@@ -223,22 +223,6 @@ const zhHans: Dict = {
         },
       ],
       requirement: '免费版最多保存 {limit} 条，Pro 不限量。',
-    },
-    androidBeta: {
-      title: 'TweeTok Android 版 – 加入内测',
-      description: 'TweeTok Android 版正在 Google Play 上内测，三步即可加入。内测期间所有 Pro 功能免费。',
-      h1: 'TweeTok Android 内测',
-      lead: 'Android 版正式上架前，正在 Google Play 上测试。现在加入，内测期间所有 Pro 功能都免费。',
-      stepsTitle: '三步加入',
-      steps: [
-        { title: '加入 Google 群组', body: '用你的 Google 账号登录，加入测试群组。', action: '打开群组' },
-        { title: '成为测试人员', body: '用同一个 Google 账号打开测试页面，点“成为测试人员”。', action: '打开测试页面' },
-        { title: '从 Google Play 安装', body: '从 Google Play 安装 TweeTok，登录 X 就可以开始刷了。', action: '打开 Google Play' },
-      ],
-      freeTitle: '内测期免费解锁',
-      freeItems: ['不限量离线缓存', '高级过滤', 'WebDAV 云端同步', '多账号'],
-      requirements: '需要 Android 12 或更高版本、Google Play、X 账号，且年满 18 周岁。',
-      sameAccount: '三步都要用同一个 Google 账号，否则 Google Play 里找不到这个 App。',
     },
   },
   notFound: {

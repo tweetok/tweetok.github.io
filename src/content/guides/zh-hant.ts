@@ -10,7 +10,7 @@ const zhHant: GuidesDict = {
   updated: '2026 年 11 月更新',
   relatedTitle: '更多指南',
   ctaTitle: '用你自己的動態試試看',
-  ctaBody: 'TweeTok 可免費下載，支援 iPhone、iPad 和 Apple TV，Android 版測試也歡迎所有人加入。',
+  ctaBody: 'TweeTok 可免費下載：iPhone、iPad 和 Apple TV 請前往 App Store，Android 請前往 Google Play。',
   guides: [
     {
       slug: 'apple-tv',
