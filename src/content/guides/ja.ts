@@ -10,7 +10,7 @@ const ja: GuidesDict = {
   updated: '2026年11月更新',
   relatedTitle: 'ほかのガイド',
   ctaTitle: '自分のフィードで試してみる',
-  ctaBody: 'TweeTok は iPhone、iPad、Apple TV 向けに無料でダウンロードできます。Android 版のベータテストにはどなたでも参加できます。',
+  ctaBody: 'TweeTok は、iPhone、iPad、Apple TV 向けは App Store から、Android 向けは Google Play から無料でダウンロードできます。',
   guides: [
     {
       slug: 'apple-tv',

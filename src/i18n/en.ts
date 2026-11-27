@@ -13,7 +13,7 @@ const en = {
     gridView: 'Grid view',
     appleTv: 'Apple TV',
     offline: 'Offline cache',
-    android: 'Android beta',
+    android: 'Android',
     pricing: 'Pricing',
     guides: 'Guides',
     faq: 'FAQ',
@@ -28,8 +28,8 @@ const en = {
     appStore: 'Download on the App Store',
     appStoreShort: 'App Store',
     appStoreNote: 'Free for iPhone, iPad and Apple TV',
-    android: 'Join the Android beta',
-    androidNote: 'Pro is free during the beta',
+    android: 'Get it on Google Play',
+    androidNote: 'Free for Android phones',
   },
   hero: {
     title: 'Full screen or grid. Your feed, rehung.',
@@ -38,7 +38,7 @@ const en = {
     toggleToFull: 'Show full screen',
     toggleToGrid: 'Show grid',
     demoCaption: 'Tap the button to switch views, the same way you do in the app.',
-    platforms: 'iPhone, iPad and Apple TV. Android in beta.',
+    platforms: 'iPhone, iPad, Apple TV and Android.',
   },
   wall: {
     title: 'What’s on the wall',
@@ -140,7 +140,7 @@ const en = {
       },
       {
         q: 'Which devices does it run on?',
-        a: 'iPhone, iPad and Apple TV, from the App Store. The Android app is in beta on Google Play, and anyone can join.',
+        a: 'iPhone, iPad and Apple TV from the App Store, and Android phones from Google Play.',
       },
       {
         q: 'Do I need to buy Pro again for Apple TV?',
@@ -227,23 +227,6 @@ const en = {
         },
       ],
       requirement: 'Free users can keep up to {limit} posts. Pro removes the limit.',
-    },
-    androidBeta: {
-      title: 'TweeTok for Android – join the beta',
-      description:
-        'TweeTok for Android is in beta on Google Play. Join in three steps. All Pro features are free during the beta.',
-      h1: 'TweeTok for Android beta',
-      lead: 'The Android app is in testing on Google Play before its public release. Join now and every Pro feature is free while the beta runs.',
-      stepsTitle: 'Join in three steps',
-      steps: [
-        { title: 'Join the Google group', body: 'Sign in with your Google account and join the testers group.', action: 'Open the group' },
-        { title: 'Become a tester', body: 'With the same Google account, open the testing page and tap “Become a tester”.', action: 'Open the testing page' },
-        { title: 'Install from Google Play', body: 'Install TweeTok from Google Play, sign in with X and start browsing.', action: 'Open Google Play' },
-      ],
-      freeTitle: 'Free during the beta',
-      freeItems: ['Unlimited offline cache', 'Advanced filters', 'Cloud sync with WebDAV', 'Multiple accounts'],
-      requirements: 'Needs Android 12 or later, Google Play, an X account, and you must be 18 or older.',
-      sameAccount: 'Use the same Google account for all three steps, or Google Play won’t show the app.',
     },
   },
   notFound: {

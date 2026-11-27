@@ -1,5 +1,5 @@
 ---
-import { LOCALES, CONTACT_EMAIL, PRIVACY_URL, SUPPORT_URL, CHILD_SAFETY_URL, dict, pathFor, type Locale } from '../i18n/locales';
+import { ANDROID_STORE_URL, LOCALES, CONTACT_EMAIL, PRIVACY_URL, SUPPORT_URL, CHILD_SAFETY_URL, dict, pathFor, type Locale } from '../i18n/locales';
 
 interface Props {
   locale: Locale;
@@ -26,7 +26,7 @@ const year = new Date().getFullYear();
         <li><a href={pathFor(locale, 'grid-view')}>{t.nav.gridView}</a></li>
         <li><a href={pathFor(locale, 'apple-tv')}>{t.nav.appleTv}</a></li>
         <li><a href={pathFor(locale, 'offline')}>{t.nav.offline}</a></li>
-        <li><a href={pathFor(locale, 'android-beta')}>{t.nav.android}</a></li>
+        <li><a href={ANDROID_STORE_URL} rel="noopener">{t.nav.android}</a></li>
         <li><a href={pathFor(locale, 'guides')}>{t.nav.guides}</a></li>
       </ul>
     </nav>

@@ -45,7 +45,7 @@ const en: GuidesDict = {
   updated: 'Updated November 2026',
   relatedTitle: 'More guides',
   ctaTitle: 'Try it on your own feed',
-  ctaBody: 'TweeTok is free to download for iPhone, iPad and Apple TV, and the Android beta is open to everyone.',
+  ctaBody: 'TweeTok is free to download for iPhone, iPad and Apple TV on the App Store, and for Android on Google Play.',
   guides: [
     {
       slug: 'apple-tv',

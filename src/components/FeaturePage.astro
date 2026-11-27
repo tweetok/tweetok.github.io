@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import StoreButtons from './StoreButtons.astro';
-import { dict, pathFor, FREE_CACHE_LIMIT, type Locale } from '../i18n/locales';
+import { ANDROID_STORE_URL, dict, pathFor, FREE_CACHE_LIMIT, type Locale } from '../i18n/locales';
 import { appJsonLd, breadcrumbJsonLd, fill } from '../lib/seo';
 
 interface Props {
@@ -22,7 +22,6 @@ const others = [
   { slug: 'grid-view', label: t.nav.gridView },
   { slug: 'apple-tv', label: t.nav.appleTv },
   { slug: 'offline', label: t.nav.offline },
-  { slug: 'android-beta', label: t.nav.android },
 ].filter((o) => o.slug !== slug);
 ---
 
@@ -65,6 +64,7 @@ const others = [
     <div class="wrap">
       <ul>
         {others.map((o) => <li><a href={pathFor(locale, o.slug)}>{o.label}</a></li>)}
+        <li><a href={ANDROID_STORE_URL} rel="noopener">{t.nav.android}</a></li>
         <li><a href={`${pathFor(locale)}#pricing`}>{t.nav.pricing}</a></li>
       </ul>
     </div>

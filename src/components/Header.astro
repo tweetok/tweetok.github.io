@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import icon from '../assets/icon.png';
-import { LOCALES, dict, localeInfo, pathFor, type Locale } from '../i18n/locales';
+import { ANDROID_STORE_URL, LOCALES, dict, localeInfo, pathFor, type Locale } from '../i18n/locales';
 
 interface Props {
   locale: Locale;
@@ -17,7 +17,7 @@ const links = [
   { href: pathFor(locale, 'grid-view'), label: t.nav.gridView, slug: 'grid-view' },
   { href: pathFor(locale, 'apple-tv'), label: t.nav.appleTv, slug: 'apple-tv' },
   { href: pathFor(locale, 'offline'), label: t.nav.offline, slug: 'offline' },
-  { href: pathFor(locale, 'android-beta'), label: t.nav.android, slug: 'android-beta' },
+  { href: ANDROID_STORE_URL, label: t.nav.android, slug: 'google-play' },
   { href: pathFor(locale, 'guides'), label: t.nav.guides, slug: 'guides' },
   { href: `${home}#pricing`, label: t.nav.pricing, slug: '#pricing' },
 ];

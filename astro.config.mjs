@@ -12,7 +12,8 @@ export default defineConfig({
   ),
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      // /android-beta/ only redirects to Google Play now that the Android app is public.
+      filter: (page) => !page.includes('/404') && !page.includes('/android-beta'),
       i18n: {
         defaultLocale: 'en',
         locales: {

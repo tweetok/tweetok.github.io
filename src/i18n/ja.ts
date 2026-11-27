@@ -12,7 +12,7 @@ const ja: Dict = {
     gridView: 'グリッド表示',
     appleTv: 'Apple TV',
     offline: 'オフラインキャッシュ',
-    android: 'Android ベータ版',
+    android: 'Android',
     pricing: '料金',
     guides: '使い方ガイド',
     faq: 'よくある質問',
@@ -27,8 +27,8 @@ const ja: Dict = {
     appStore: 'App Store からダウンロード',
     appStoreShort: 'App Store',
     appStoreNote: 'iPhone、iPad、Apple TV に無料で対応',
-    android: 'Android ベータ版に参加',
-    androidNote: 'ベータ期間中は Pro を無料で利用できます',
+    android: 'Google Play で手に入れよう',
+    androidNote: 'Android スマートフォンに無料で対応',
   },
   hero: {
     title: '全画面でも、グリッドでも。いつものフィードを新しい見え方で。',
@@ -37,7 +37,7 @@ const ja: Dict = {
     toggleToFull: '全画面で表示',
     toggleToGrid: 'グリッドで表示',
     demoCaption: 'ボタンをタップすると表示が切り替わります。アプリでの操作と同じです。',
-    platforms: 'iPhone、iPad、Apple TV に対応。Android はベータ版を公開中です。',
+    platforms: 'iPhone、iPad、Apple TV、Android に対応。',
   },
   wall: {
     title: 'TweeTok でできること',
@@ -139,7 +139,7 @@ const ja: Dict = {
       },
       {
         q: 'どのデバイスで使えますか？',
-        a: 'iPhone、iPad、Apple TV で、App Store から入手できます。Android アプリは Google Play でベータ版を公開しており、どなたでも参加できます。',
+        a: 'iPhone、iPad、Apple TV は App Store から、Android スマートフォンは Google Play から入手できます。',
       },
       {
         q: 'Apple TV で使うには Pro をもう一度購入する必要がありますか？',
@@ -226,23 +226,6 @@ const ja: Dict = {
         },
       ],
       requirement: '無料版では最大 {limit} 件まで保存できます。Pro では上限がなくなります。',
-    },
-    androidBeta: {
-      title: 'TweeTok for Android – ベータ版に参加',
-      description:
-        'TweeTok for Android は Google Play でベータ版を公開しています。3つのステップで参加でき、ベータ期間中は Pro のすべての機能を無料で利用できます。',
-      h1: 'TweeTok for Android ベータ版',
-      lead: 'Android アプリは、一般公開に向けて Google Play でテスト中です。今参加すると、ベータ期間中は Pro のすべての機能を無料で使えます。',
-      stepsTitle: '3つのステップで参加',
-      steps: [
-        { title: 'Google グループに参加', body: 'Google アカウントでログインし、テスターグループに参加します。', action: 'グループを開く' },
-        { title: 'テスターになる', body: '同じ Google アカウントでテストページを開き、「テスターになる」をタップします。', action: 'テストページを開く' },
-        { title: 'Google Play からインストール', body: 'Google Play から TweeTok をインストールし、X でログインして閲覧を始めます。', action: 'Google Play を開く' },
-      ],
-      freeTitle: 'ベータ期間中は無料',
-      freeItems: ['オフラインキャッシュ無制限', '高度なフィルタ', 'WebDAV でのクラウド同期', '複数アカウント'],
-      requirements: 'Android 12 以降、Google Play、X アカウントが必要です。また、18歳以上である必要があります。',
-      sameAccount: '3つのステップはすべて同じ Google アカウントで行ってください。異なるアカウントだと Google Play にアプリが表示されません。',
     },
   },
   notFound: {

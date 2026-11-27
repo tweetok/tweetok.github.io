@@ -5,6 +5,7 @@
 // Events
 // - $pageview         with referrer and UTM parameters (added by PostHog)
 // - app_store_click   a click on an App Store button: position, campaign, page, locale
+// - play_store_click  a click on a Google Play button: same properties
 //
 // The slim PostHog build is loaded after the page has loaded, so it never delays the first paint.
 // Note: cookieless mode must also be turned on in the PostHog project settings,

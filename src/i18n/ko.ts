@@ -12,7 +12,7 @@ const ko: Dict = {
     gridView: '그리드 보기',
     appleTv: 'Apple TV',
     offline: '오프라인 캐시',
-    android: 'Android 베타',
+    android: 'Android',
     pricing: '가격',
     guides: '가이드',
     faq: '자주 묻는 질문',
@@ -27,8 +27,8 @@ const ko: Dict = {
     appStore: 'App Store에서 다운로드',
     appStoreShort: 'App Store',
     appStoreNote: 'iPhone, iPad, Apple TV에서 무료',
-    android: 'Android 베타 참여하기',
-    androidNote: '베타 기간에는 Pro가 무료입니다',
+    android: 'Google Play에서 다운로드',
+    androidNote: 'Android 휴대전화에서 무료',
   },
   hero: {
     title: '전체 화면 또는 그리드. 피드를 새롭게 펼쳐 보세요.',
@@ -37,7 +37,7 @@ const ko: Dict = {
     toggleToFull: '전체 화면으로 보기',
     toggleToGrid: '그리드로 보기',
     demoCaption: '앱에서와 똑같이 버튼을 탭해 보기 방식을 전환해 보세요.',
-    platforms: 'iPhone, iPad, Apple TV 지원. Android는 베타 중입니다.',
+    platforms: 'iPhone, iPad, Apple TV, Android 지원.',
   },
   wall: {
     title: '이런 기능이 있습니다',
@@ -139,7 +139,7 @@ const ko: Dict = {
       },
       {
         q: '어떤 기기에서 사용할 수 있나요?',
-        a: 'App Store에서 iPhone, iPad, Apple TV용으로 받을 수 있습니다. Android 앱은 Google Play에서 베타 중이며, 누구나 참여할 수 있습니다.',
+        a: 'iPhone, iPad, Apple TV용은 App Store에서, Android 휴대전화용은 Google Play에서 받을 수 있습니다.',
       },
       {
         q: 'Apple TV에서 Pro를 다시 구매해야 하나요?',
@@ -226,23 +226,6 @@ const ko: Dict = {
         },
       ],
       requirement: '무료 사용자는 최대 {limit}개 게시물을 보관할 수 있습니다. Pro에서는 제한이 없습니다.',
-    },
-    androidBeta: {
-      title: 'Android용 TweeTok – 베타 참여하기',
-      description:
-        'Android용 TweeTok이 Google Play에서 베타 테스트 중입니다. 세 단계로 참여할 수 있으며, 베타 기간에는 모든 Pro 기능이 무료입니다.',
-      h1: 'Android용 TweeTok 베타',
-      lead: 'Android 앱은 정식 출시 전 Google Play에서 테스트 중입니다. 지금 참여하면 베타 기간 동안 모든 Pro 기능을 무료로 사용할 수 있습니다.',
-      stepsTitle: '세 단계로 참여하기',
-      steps: [
-        { title: 'Google 그룹 가입', body: 'Google 계정으로 로그인하고 테스터 그룹에 가입하세요.', action: '그룹 열기' },
-        { title: '테스터 되기', body: '같은 Google 계정으로 테스트 페이지를 열고 “테스터 되기”를 탭하세요.', action: '테스트 페이지 열기' },
-        { title: 'Google Play에서 설치', body: 'Google Play에서 TweeTok을 설치하고 X로 로그인한 뒤 둘러보세요.', action: 'Google Play 열기' },
-      ],
-      freeTitle: '베타 기간 무료',
-      freeItems: ['오프라인 캐시 무제한', '고급 필터', 'WebDAV 클라우드 동기화', '여러 계정'],
-      requirements: 'Android 12 이상, Google Play, X 계정이 필요하며 만 18세 이상이어야 합니다.',
-      sameAccount: '세 단계 모두 같은 Google 계정을 사용하세요. 그렇지 않으면 Google Play에 앱이 표시되지 않습니다.',
     },
   },
   notFound: {
