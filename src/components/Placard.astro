@@ -5,15 +5,18 @@ interface Props {
   where: string;
   tiers: string[];
   more?: { href: string; label: string };
+  /** a how-to guide for this feature, linked by its headline */
+  guide?: { href: string; label: string };
 }
 
-const { title, where, tiers, more } = Astro.props;
+const { title, where, tiers, more, guide } = Astro.props;
 ---
 
 <div class="placard">
   <h3>{title}</h3>
   <p class="where">{where}</p>
   <p class="body"><slot /></p>
+  {guide && <a class="guide" href={guide.href}>{guide.label}</a>}
   <div class="foot">
     <ul class="tiers">
       {tiers.map((tier) => <li>{tier}</li>)}
@@ -48,6 +51,19 @@ const { title, where, tiers, more } = Astro.props;
     margin-top: 10px;
     font-size: 1.0625rem;
     line-height: 1.55;
+  }
+  .guide {
+    margin-top: 12px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--paper-ink);
+  }
+  .guide::after {
+    content: ' →';
+  }
+  .guide:focus-visible {
+    outline-color: var(--paper-ink);
   }
   .foot {
     margin-top: 16px;
