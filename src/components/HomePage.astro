@@ -7,6 +7,7 @@ import Placard from './Placard.astro';
 import StoreButtons from './StoreButtons.astro';
 import { dict, pathFor, PRIVACY_URL, FREE_CACHE_LIMIT, type Locale } from '../i18n/locales';
 import { shot, tvShot } from '../lib/shots';
+import { guide } from '../content/guides';
 import { appJsonLd, faqJsonLd, websiteJsonLd, fill } from '../lib/seo';
 
 interface Props {
@@ -26,8 +27,8 @@ const items = [
   { key: 'feed', img: shot(locale, '2_feed'), tier: 'free' as Tier },
   { key: 'grid', img: shot(locale, '1_grid'), tier: 'free' as Tier, more: 'grid-view' },
   { key: 'lists', img: shot(locale, '3_sheet'), tier: 'free' as Tier },
-  { key: 'filter', img: shot(locale, '4_filter'), tier: 'mixed' as Tier },
-  { key: 'cache', img: shot(locale, '5_cache'), tier: 'mixed' as Tier, more: 'offline' },
+  { key: 'filter', img: shot(locale, '4_filter'), tier: 'mixed' as Tier, guide: 'photos-and-videos-only' },
+  { key: 'cache', img: shot(locale, '5_cache'), tier: 'mixed' as Tier, more: 'offline', guide: 'download-videos' },
 ] as const;
 ---
 
@@ -68,6 +69,7 @@ const items = [
                   where={copy.where}
                   tiers={tierLabels(item.tier)}
                   more={'more' in item ? { href: pathFor(locale, item.more), label: w.more } : undefined}
+                  guide={'guide' in item ? { href: pathFor(locale, `guides/${item.guide}`), label: guide(locale, item.guide).h1 } : undefined}
                 >
                   {copy.body}
                 </Placard>
