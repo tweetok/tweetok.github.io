@@ -133,10 +133,10 @@ const en: GuidesDict = {
     },
     {
       slug: 'hide-retweets',
-      title: 'How to hide retweets (reposts) on X (Twitter) – turn them off for every account',
+      title: 'How to hide reposts on X (Twitter) and turn them all off',
       description:
-        'X only lets you turn off reposts one account at a time, and only for new ones. Here is how that works, and how to hide every retweet from your timeline and lists at once.',
-      h1: 'How to hide retweets on X',
+        'On X, “Turn off reposts” hides one account’s reposts from your timeline, and they aren’t notified. Here’s how to do it, and how to hide every repost at once.',
+      h1: 'How to hide reposts on X',
       lead: 'You follow people for what they post, but your timeline fills up with what they repost. Here is how to see only original posts.',
       image: 'filter',
       imageAlt: 'TweeTok filter menu with Hide Retweets turned on',
