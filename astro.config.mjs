@@ -13,7 +13,8 @@ export default defineConfig({
   integrations: [
     sitemap({
       // /android-beta/ only redirects to Google Play now that the Android app is public.
-      filter: (page) => !page.includes('/404') && !page.includes('/android-beta'),
+      // /get/ is the QR-code redirect for phones.
+      filter: (page) => !page.includes('/404') && !page.includes('/android-beta') && !page.endsWith('/get/'),
       i18n: {
         defaultLocale: 'en',
         locales: {

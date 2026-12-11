@@ -29,6 +29,7 @@ const zhHant: Dict = {
     appStoreNote: 'iPhone、iPad 和 Apple TV 皆可免費下載',
     android: '前往 Google Play 下載',
     androidNote: 'Android 手機免費下載',
+    qr: '用手機掃描下載',
   },
   hero: {
     title: '全螢幕，或瀑布流。你的動態，換個方式看。',

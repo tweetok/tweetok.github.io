@@ -6,6 +6,8 @@
 // - $pageview         with referrer and UTM parameters (added by PostHog)
 // - app_store_click   a click on an App Store button: position, campaign, page, locale
 // - play_store_click  a click on a Google Play button: same properties
+// - qr_open           a phone opened /get/ from a desktop QR code: campaign, store it was sent to
+// Every event carries `platform` (ios, android, desktop, other), set in Base.astro's head.
 //
 // The slim PostHog build is loaded after the page has loaded, so it never delays the first paint.
 // Note: cookieless mode must also be turned on in the PostHog project settings,
@@ -23,6 +25,7 @@ function common() {
     site: 'website',
     page_path: location.pathname,
     page_locale: document.documentElement.lang,
+    platform: document.documentElement.dataset.platform,
   };
 }
 
@@ -52,6 +55,21 @@ function track(name: string, props: Record<string, unknown>, beacon = false) {
     return;
   }
   loadClient().then((ph) => ph.capture(name, props, beacon ? { transport: 'sendBeacon' } : undefined));
+}
+
+/**
+ * Send one event and resolve once it has been handed to the browser, or after `timeoutMs`,
+ * so a page that redirects right away (/get/) doesn't lose it.
+ */
+export function trackThen(name: string, props: Record<string, unknown>, timeoutMs = 800): Promise<void> {
+  if (!isProduction) {
+    console.debug(`[analytics] ${name}`, { ...common(), ...props });
+    return Promise.resolve();
+  }
+  const sent = loadClient().then((ph) => {
+    ph.capture(name, { ...common(), ...props }, { transport: 'sendBeacon' });
+  });
+  return Promise.race([sent, new Promise<void>((r) => setTimeout(r, timeoutMs))]).catch(() => undefined);
 }
 
 export function initAnalytics() {

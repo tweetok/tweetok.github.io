@@ -27,6 +27,18 @@ const ogImage = new URL(info.og, SITE).href;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      // Which store to offer, set before first paint so the wrong button never flashes:
+      // ios (iPhone, iPad, iPadOS reporting as Mac), android, desktop (gets a QR code), other.
+      (function () {
+        var u = navigator.userAgent || '';
+        var p = 'desktop';
+        if (/Android/i.test(u)) p = 'android';
+        else if (/iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1)) p = 'ios';
+        else if (/Mobi|Tablet|CrOS|Silk|KF[A-Z]{2,4}/i.test(u)) p = 'other';
+        document.documentElement.dataset.platform = p;
+      })();
+    </script>
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}

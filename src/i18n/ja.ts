@@ -29,6 +29,7 @@ const ja: Dict = {
     appStoreNote: 'iPhone、iPad、Apple TV に無料で対応',
     android: 'Google Play で手に入れよう',
     androidNote: 'Android スマートフォンに無料で対応',
+    qr: 'スマートフォンで読み取ってダウンロード',
   },
   hero: {
     title: '全画面でも、グリッドでも。いつものフィードを新しい見え方で。',

@@ -1,0 +1,78 @@
+---
+// Target of the QR codes desktop visitors see next to the store buttons (StoreButtons.astro).
+// A phone that opens /get/?c=<campaign> is sent to its own store, tagged with the same campaign token plus
+// "-qr". Anything else (a desktop, an unknown device) sees both store links.
+// Not localized, noindex, and kept out of the sitemap (astro.config.mjs).
+import { APP_STORE_ID, APP_STORE_PROVIDER_TOKEN, ANDROID_PACKAGE } from '../i18n/locales';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Get TweeTok</title>
+    <meta name="theme-color" content="#1d151a" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+        gap: 16px;
+        background: #1d151a;
+        color: #eee7de;
+        font: 16px/1.5 system-ui, sans-serif;
+        text-align: center;
+      }
+      a {
+        color: inherit;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="get" data-app-id={APP_STORE_ID} data-pt={APP_STORE_PROVIDER_TOKEN} data-package={ANDROID_PACKAGE}>
+      <p>TweeTok</p>
+      <p><a id="ios" href={`https://apps.apple.com/app/id${APP_STORE_ID}`}>App Store</a></p>
+      <p><a id="android" href={`https://play.google.com/store/apps/details?id=${ANDROID_PACKAGE}`}>Google Play</a></p>
+    </div>
+    <script is:inline>
+      (function () {
+        var u = navigator.userAgent || '';
+        var p = 'desktop';
+        if (/Android/i.test(u)) p = 'android';
+        else if (/iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1)) p = 'ios';
+        else if (/Mobi|Tablet|CrOS|Silk|KF[A-Z]{2,4}/i.test(u)) p = 'other';
+        document.documentElement.dataset.platform = p;
+      })();
+    </script>
+    <script>
+      import { trackThen } from '../lib/analytics';
+
+      const el = document.getElementById('get')!;
+      const raw = new URLSearchParams(location.search).get('c') ?? '';
+      // Only accept tokens shaped like the ones StoreButtons makes.
+      const base = /^web-[a-z0-9-]{1,40}$/.test(raw) ? raw : 'web-qr';
+      const campaign = base.endsWith('-qr') ? base : `${base}-qr`;
+
+      const ios = new URL(`https://apps.apple.com/app/apple-store/id${el.dataset.appId}`);
+      ios.searchParams.set('pt', el.dataset.pt!);
+      ios.searchParams.set('ct', campaign.slice(0, 40));
+      ios.searchParams.set('mt', '8');
+      const android = new URL('https://play.google.com/store/apps/details');
+      android.searchParams.set('id', el.dataset.package!);
+      android.searchParams.set('referrer', `utm_source=tweetok.github.io&utm_medium=qr&utm_campaign=${campaign}`);
+      (document.getElementById('ios') as HTMLAnchorElement).href = ios.href;
+      (document.getElementById('android') as HTMLAnchorElement).href = android.href;
+
+      const platform = document.documentElement.dataset.platform;
+      const target = platform === 'ios' ? ios.href : platform === 'android' ? android.href : null;
+      trackThen('qr_open', { campaign, store: target ? platform : 'none' }).then(() => {
+        if (target) location.replace(target);
+      });
+    </script>
+  </body>
+</html>
