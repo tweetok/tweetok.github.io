@@ -29,6 +29,7 @@ const ko: Dict = {
     appStoreNote: 'iPhone, iPad, Apple TV에서 무료',
     android: 'Google Play에서 다운로드',
     androidNote: 'Android 휴대전화에서 무료',
+    qr: '휴대전화로 스캔해 다운로드',
   },
   hero: {
     title: '전체 화면 또는 그리드. 피드를 새롭게 펼쳐 보세요.',

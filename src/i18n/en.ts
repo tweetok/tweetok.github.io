@@ -30,6 +30,7 @@ const en = {
     appStoreNote: 'Free for iPhone, iPad and Apple TV',
     android: 'Get it on Google Play',
     androidNote: 'Free for Android phones',
+    qr: 'Scan with your phone to download',
   },
   hero: {
     title: 'Full screen or grid. Your feed, rehung.',

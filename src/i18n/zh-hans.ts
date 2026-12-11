@@ -29,6 +29,7 @@ const zhHans: Dict = {
     appStoreNote: '免费，支持 iPhone、iPad 和 Apple TV',
     android: '在 Google Play 下载',
     androidNote: '免费，支持 Android 手机',
+    qr: '用手机扫码下载',
   },
   hero: {
     title: '全屏，或者瀑布流。换个方式看你关注的内容。',
