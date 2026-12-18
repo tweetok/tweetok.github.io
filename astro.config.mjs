@@ -1,6 +1,19 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { copyFile } from 'node:fs/promises';
+
+// Search Console has shown sitemap-index.xml and sitemap-0.xml as "Couldn't fetch" since they were
+// first submitted, so the URL list is also published at the conventional /sitemap.xml.
+// Runs after the sitemap integration, which writes sitemap-0.xml in the same hook.
+const sitemapAlias = {
+  name: 'sitemap-xml-alias',
+  hooks: {
+    'astro:build:done': async ({ dir }) => {
+      await copyFile(new URL('sitemap-0.xml', dir), new URL('sitemap.xml', dir));
+    },
+  },
+};
 
 export default defineConfig({
   site: 'https://tweetok.github.io',
@@ -26,5 +39,6 @@ export default defineConfig({
         },
       },
     }),
+    sitemapAlias,
   ],
 });
